@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>✦ AI Video Studio</h2>
+        <span>CREATE • IMAGINE • GENERATE</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tag">YOUR CREATIVE SPACE</p>
+            <h1>Turn your imagination<br>into <span>motion.</span></h1>
+            <p class="subtitle">
+                Describe your idea and get ready to create something amazing.
+            </p>
+        </section>
+
+        <section class="studio">
+            <label for="prompt">Describe your video</label>
+            <textarea id="prompt"
+                placeholder="A cinematic view of a mysterious train arriving at a station at midnight..."></textarea>
+
+            <div class="options">
+                <div>
+                    <label for="style">Video style</label>
+                    <select id="style">
+                        <option>Cinematic</option>
+                        <option>Realistic</option>
+                        <option>Animation</option>
+                        <option>Fantasy</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="ratio">Aspect ratio</label>
+                    <select id="ratio">
+                        <option value="16:9">16:9 Landscape</option>
+                        <option value="9:16">9:16 Shorts</option>
+                        <option value="1:1">1:1 Square</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="generateBtn">✦ Generate Video</button>
+            <p id="status">Your creative journey starts here.</p>
+        </section>
+
+        <section class="preview">
+            <div class="preview-icon">▶</div>
+            <h2>Your video will appear here</h2>
+            <p>Write a prompt to get started.</p>
+        </section>
+    </main>
+
+    <footer>AI Video Studio · Made with creativity</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
